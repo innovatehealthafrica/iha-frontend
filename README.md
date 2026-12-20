@@ -1,4 +1,4 @@
-# Innovate Health Africa Web App
+# Innovate Health Africa Website
 
 ## Getting Started
 
