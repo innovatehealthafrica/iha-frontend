@@ -4,6 +4,9 @@ import PillarCardGrid, { PillarCard } from '@/components/pillar-card-grid'
 import researchPlaceholder from "@/assets/images/Mpox.jpg";
 import digitalHealthReadinessReport from "@/assets/images/the_state_of_digital_health_readines_in_the_african_health_workforce_report_2026.png";
 import digitalHealthliteracyframework from "@/assets/images/digital-health-literacy-framework.jpeg";
+import multisectoralApproach from "@/assets/images/multi-sectoral-workforce-readiness-africa-on-digital-health.jpg";
+import frontlineIntelligenceReport from "@/assets/images/frontline-intelligence-report-2026.jpg";
+
 
 export const metadata: Metadata = {
   title: "Implementation Research | InnovateHealth Africa",
@@ -41,6 +44,24 @@ const cards: PillarCard[] = [
     image: researchPlaceholder,
     externalLink: { label: "Read More", href: "https://preprints.jmir.org/preprint/84758" },
   },
+  {
+    id: 'multisectoral-approach-to-digital-health-workforce-readiness-in-africa',
+    title:
+      'Advancing a Multisectoral Approach to Digital Health Workforce Readiness in Africa: A Technical Dialogue Communiqué',
+    description:
+      'A policy communiqué synthesising expert deliberations on digital health workforce readiness in Africa, outlining six strategic priorities and a multisectoral call to action to strengthen workforce competencies, institutional capacity, sustainabile investment and accountability for digital transfomation.',
+    image: multisectoralApproach,
+    externalLink: { label: "Read More", href: "https://doi.org/10.5281/zenodo.24463089" },
+  },
+  {
+    id: 'frontline-intelligence-report-2026',
+    title:
+      'Frontline Intelligence Report, 2026',
+    description:
+      'A multi-country report synthesising 78 frontline healthcare delivery chalenges identified by 28 Africa Healthcare Innovation Fellowship (AHIF) fellows across 10 Sub-Saharan African countries. It provides practitioner-led intelligence on systemic and operational gaps to inform digital health innovation, policy, impelementation research and health system strenthening.',
+    image: frontlineIntelligenceReport,
+    externalLink: { label: "Read More", href: "https://doi.org/10.5281/zenodo.24121003" },
+  }
 ]
 
 const Page = () => <PillarCardGrid title="Our Research" cards={cards} />
